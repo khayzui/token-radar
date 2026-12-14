@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAUNCH RADAR — pre-token protocols ranked by implied value</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div>
+      <h1>LAUNCH RADAR</h1>
+      <p class="tagline">Pre-token protocols ranked by implied value — priced from the market's own multiples, farmed with a plan.</p>
+    </div>
+  </div>
+  <div class="top-meta" id="top-meta"></div>
+</header>
+<section class="kpis" id="kpis" aria-label="Radar summary"></section>
+<nav class="tabs" id="tabs" aria-label="Views">
+  <button data-tab="board" class="tab active">Board</button>
+  <button data-tab="comps" class="tab">Market comps</button>
+  <button data-tab="model" class="tab">Model</button>
+</nav>
+<main id="app" aria-busy="true"></main>
+<aside id="drawer" class="drawer" aria-label="Protocol detail" hidden></aside>
+<footer class="foot" id="foot"></footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
